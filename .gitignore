@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Full catalogue snapshot (too large for GitHub — keep on disk / regenerate via npm run export:catalog)
+public/data/local-catalog.json
+public/data/local-catalog.json.tmp
+public/data/catalog-lite.json
+# Expanded shards stay local; Vercel build extracts from product-details.tar.gz
+public/data/product-details/
+!public/data/product-details.tar.gz
+public/data/.export-progress.json
+public/data/.backfill-progress.json
+public/data/export-log.txt
+public/data/backfill-log.txt
+public/data/_sample-yellow-agate.json
+public/data/*.tmp
+tmp/
+# NOTE: public/data/pages/*.json + categories.json ARE committed (Vercel static catalogue)

@@ -1,0 +1,266 @@
+[
+  {
+    "label": "Yellow Sapphire Stone",
+    "slug": "k/yellow-sapphire-stone",
+    "beforeIn": 69,
+    "after": 30,
+    "capped": true,
+    "removed": 39
+  },
+  {
+    "label": "Blue Sapphire Stone",
+    "slug": "k/blue-sapphire-stone",
+    "beforeIn": 50,
+    "after": 30,
+    "capped": true,
+    "removed": 20
+  },
+  {
+    "label": "Diamond Stone",
+    "slug": "k/diamond-stone",
+    "beforeIn": 22,
+    "after": 22,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Emerald Stone",
+    "slug": "k/emerald-stone",
+    "beforeIn": 65,
+    "after": 30,
+    "capped": true,
+    "removed": 35
+  },
+  {
+    "label": "Ruby Stone",
+    "slug": "k/manik-ruby-stone",
+    "beforeIn": 123,
+    "after": 30,
+    "capped": true,
+    "removed": 93
+  },
+  {
+    "label": "Red Coral (Italy)",
+    "slug": "k/red-coral-italy-stone",
+    "beforeIn": 138,
+    "after": 30,
+    "capped": true,
+    "removed": 108
+  },
+  {
+    "label": "Gomed Stone",
+    "slug": "k/hessonite-gomed-garnet-stone",
+    "beforeIn": 176,
+    "after": 30,
+    "capped": true,
+    "removed": 146
+  },
+  {
+    "label": "Natural Basra Pearl Stone",
+    "slug": "k/natural-basra-pearl-stone",
+    "beforeIn": 27,
+    "after": 27,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "South Sea Pearl Stone",
+    "slug": "k/south-sea-pearl-stone",
+    "beforeIn": 89,
+    "after": 30,
+    "capped": true,
+    "removed": 59
+  },
+  {
+    "label": "Kanak Kheth Cats Eye Stone",
+    "slug": "k/cats-eye-kanak-kheth-stone",
+    "beforeIn": 22,
+    "after": 22,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Amethyst Stone",
+    "slug": "k/amethyst-stone",
+    "beforeIn": 157,
+    "after": 30,
+    "capped": true,
+    "removed": 127
+  },
+  {
+    "label": "Sphatik (Crystal Quartz) Stone",
+    "slug": "k/crystal-stone",
+    "beforeIn": 59,
+    "after": 30,
+    "capped": true,
+    "removed": 29
+  },
+  {
+    "label": "Opal Stone",
+    "slug": "k/opal-stone",
+    "beforeIn": 60,
+    "after": 30,
+    "capped": true,
+    "removed": 30
+  },
+  {
+    "label": "Yellow Citrine Stone",
+    "slug": "k/yellow-citrine-stone",
+    "beforeIn": 88,
+    "after": 30,
+    "capped": true,
+    "removed": 58
+  },
+  {
+    "label": "Imperial Golden Yellow Topaz Stone",
+    "slug": "k/imperial-yellow-topaz-stone",
+    "beforeIn": 10,
+    "after": 10,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "White Sapphire Stone",
+    "slug": "k/white-sapphire-gemstone",
+    "beforeIn": 10,
+    "after": 10,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Moonstone",
+    "slug": "k/moon-stone",
+    "beforeIn": 72,
+    "after": 30,
+    "capped": true,
+    "removed": 42
+  },
+  {
+    "label": "Tiger Eye Stone",
+    "slug": "k/tiger-eye-stone",
+    "beforeIn": 29,
+    "after": 29,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Turquoise Stone",
+    "slug": "k/turquoise-stone",
+    "beforeIn": 127,
+    "after": 30,
+    "capped": true,
+    "removed": 97
+  },
+  {
+    "label": "Red Garnet Stone",
+    "slug": "k/red-garnet-stone",
+    "beforeIn": 45,
+    "after": 30,
+    "capped": true,
+    "removed": 15
+  },
+  {
+    "label": "Amber Stone",
+    "slug": "k/amber-stone",
+    "beforeIn": 29,
+    "after": 29,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Blue Jade Stone",
+    "slug": "k/blue-jade-stone",
+    "beforeIn": 34,
+    "after": 30,
+    "capped": true,
+    "removed": 4
+  },
+  {
+    "label": "Green Jade Stone",
+    "slug": "k/green-jade-stone",
+    "beforeIn": 23,
+    "after": 23,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Pink Tourmaline Stone",
+    "slug": "k/pink-tourmaline-stone",
+    "beforeIn": 5,
+    "after": 5,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Red Carnelian Stone",
+    "slug": "k/red-carnelian-stone",
+    "beforeIn": 11,
+    "after": 11,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Serpentine Stone",
+    "slug": "k/serpentine-stone",
+    "beforeIn": 4,
+    "after": 4,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "White Coral Stone",
+    "slug": "k/white-coral-stone",
+    "beforeIn": 36,
+    "after": 30,
+    "capped": true,
+    "removed": 6
+  },
+  {
+    "label": "White Topaz Stone",
+    "slug": "k/white-topaz-stone",
+    "beforeIn": 117,
+    "after": 30,
+    "capped": true,
+    "removed": 87
+  },
+  {
+    "label": "Red Coral (Japan)",
+    "slug": "k/red-coral-japan-stone",
+    "beforeIn": 50,
+    "after": 30,
+    "capped": true,
+    "removed": 20
+  },
+  {
+    "label": "Black Cats Eye",
+    "slug": "k/black-cats-eye-ceylon-stone",
+    "beforeIn": 19,
+    "after": 19,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Cats Eye India Stone",
+    "slug": "k/cats-eye-india-stone",
+    "beforeIn": 231,
+    "after": 30,
+    "capped": true,
+    "removed": 201
+  },
+  {
+    "label": "Pink Sapphire Stone",
+    "slug": "k/pink-sapphire-stone",
+    "beforeIn": 1,
+    "after": 1,
+    "capped": false,
+    "removed": 0
+  },
+  {
+    "label": "Purple Sapphire (Khooni Neelam)",
+    "slug": "k/purple-sapphire-khooni-neelam",
+    "beforeIn": 3,
+    "after": 3,
+    "capped": false,
+    "removed": 0
+  }
+]

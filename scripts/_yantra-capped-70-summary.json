@@ -1,0 +1,122 @@
+[
+  {
+    "label": "Yantra Sheets",
+    "slug": "p/yantras",
+    "beforeAll": 137,
+    "beforeIn": 137,
+    "oosRemoved": 0,
+    "after": 70,
+    "capped": true,
+    "removedByCap": 67
+  },
+  {
+    "label": "Siddh Meru Yantras",
+    "slug": "p/siddh-meru-yantras",
+    "beforeAll": 44,
+    "beforeIn": 33,
+    "oosRemoved": 11,
+    "after": 33,
+    "capped": false,
+    "removedByCap": 0
+  },
+  {
+    "label": "Yantra Lockets",
+    "slug": "p/yantra-lockets",
+    "beforeAll": 170,
+    "beforeIn": 168,
+    "oosRemoved": 2,
+    "after": 70,
+    "capped": true,
+    "removedByCap": 98
+  },
+  {
+    "label": "Yantra Rings",
+    "slug": "k/silver-brass-gold-yantra-rings",
+    "beforeAll": 78,
+    "beforeIn": 78,
+    "oosRemoved": 0,
+    "after": 70,
+    "capped": true,
+    "removedByCap": 8
+  },
+  {
+    "label": "Yantra Bracelets",
+    "slug": "k/yantra-bracelets",
+    "beforeAll": 53,
+    "beforeIn": 53,
+    "oosRemoved": 0,
+    "after": 53,
+    "capped": false,
+    "removedByCap": 0
+  },
+  {
+    "label": "Yantra Kavach",
+    "slug": "k/supreme-energy-kavach",
+    "beforeAll": 39,
+    "beforeIn": 35,
+    "oosRemoved": 4,
+    "after": 35,
+    "capped": false,
+    "removedByCap": 0
+  },
+  {
+    "label": "Bhojpatra Yantras",
+    "slug": "k/yantras-on-bhojpatra",
+    "beforeAll": 37,
+    "beforeIn": 37,
+    "oosRemoved": 0,
+    "after": 37,
+    "capped": false,
+    "removedByCap": 0
+  },
+  {
+    "label": "Gemstone Yantras",
+    "slug": "k/yantras-on-gemstones",
+    "beforeAll": 50,
+    "beforeIn": 47,
+    "oosRemoved": 3,
+    "after": 47,
+    "capped": false,
+    "removedByCap": 0
+  },
+  {
+    "label": "Desktop Yantras",
+    "slug": "p/desktop-yantras",
+    "beforeAll": 43,
+    "beforeIn": 41,
+    "oosRemoved": 2,
+    "after": 41,
+    "capped": false,
+    "removedByCap": 0
+  },
+  {
+    "label": "Yantra Chowki",
+    "slug": "p/chowki-yantras",
+    "beforeAll": 6,
+    "beforeIn": 5,
+    "oosRemoved": 1,
+    "after": 5,
+    "capped": false,
+    "removedByCap": 0
+  },
+  {
+    "label": "Yantra Kits",
+    "slug": "p/yantra-kits",
+    "beforeAll": 11,
+    "beforeIn": 11,
+    "oosRemoved": 0,
+    "after": 11,
+    "capped": false,
+    "removedByCap": 0
+  },
+  {
+    "label": "Wall Hanging yantras",
+    "slug": "p/wall-hanging-yantras",
+    "beforeAll": 7,
+    "beforeIn": 7,
+    "oosRemoved": 0,
+    "after": 7,
+    "capped": false,
+    "removedByCap": 0
+  }
+]

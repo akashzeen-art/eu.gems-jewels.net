@@ -1,0 +1,550 @@
+/* ═══════════════════════════════════════════
+   TEMPLE INTRO — Cinematic Preloader (Gold Theme)
+═══════════════════════════════════════════ */
+
+.ti-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 30%, rgba(212,175,55,0.12), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 50% 80%, rgba(180,140,30,0.08), transparent 50%),
+    linear-gradient(180deg, #0a0800 0%, #120e02 30%, #0e0a00 65%, #080600 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ── Ambient glow ── */
+.ti-glow {
+  position: absolute;
+  top: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 65vw;
+  height: 65vw;
+  max-width: 750px;
+  max-height: 750px;
+  background: radial-gradient(circle, rgba(212,175,55,0.18) 0%, rgba(180,140,30,0.07) 40%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(48px);
+  opacity: 0;
+}
+
+/* ── Light rays ── */
+.ti-rays {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.ti-ray {
+  position: absolute;
+  top: -5%;
+  left: 50%;
+  width: 1px;
+  height: 80%;
+  background: linear-gradient(180deg, rgba(212,175,55,0.35), transparent 75%);
+  transform-origin: top center;
+  transform: rotate(calc((var(--ri) - 6.5) * 8deg)) translateX(-50%);
+  filter: blur(1.5px);
+  animation: tiRayPulse calc(2.8s + var(--ri) * 0.22s) ease-in-out infinite;
+  animation-delay: calc(var(--ri) * 0.18s);
+}
+
+@keyframes tiRayPulse {
+  0%, 100% { opacity: 0.2; }
+  50%       { opacity: 0.85; }
+}
+
+/* ── Floating particles ── */
+.ti-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ti-particle {
+  position: absolute;
+  bottom: 0;
+  left: calc(4% + (var(--pi) * 4.5%));
+  width: clamp(2px, 0.3vw, 3px);
+  height: clamp(2px, 0.3vw, 3px);
+  border-radius: 50%;
+  background: rgba(212,175,55,0.85);
+  opacity: 0;
+  box-shadow: 0 0 6px 2px rgba(212,175,55,0.4);
+  animation:
+    tiParticleRise calc(3.5s + (var(--pi) * 0.18s)) ease-in infinite,
+    tiParticleSway calc(2s + (var(--pi) * 0.12s)) ease-in-out infinite alternate;
+  animation-delay: calc(var(--pi) * 0.22s);
+}
+
+@keyframes tiParticleRise {
+  0%   { transform: translateY(0);     opacity: 0; }
+  10%  { opacity: 0.9; }
+  80%  { opacity: 0.4; }
+  100% { transform: translateY(-85vh); opacity: 0; }
+}
+
+@keyframes tiParticleSway {
+  from { margin-left: -8px; }
+  to   { margin-left:  8px; }
+}
+
+/* ── Floating Sanskrit mantras ── */
+.ti-mantras {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.ti-mantra {
+  position: absolute;
+  font-family: var(--rt-font-display, 'Cormorant Garamond', Georgia, serif);
+  font-size: clamp(0.7rem, 1.4vw, 1.1rem);
+  color: rgba(212,175,55,0.22);
+  animation: tiMantraFloat calc(5s + var(--mi) * 0.8s) ease-in-out infinite alternate;
+  animation-delay: calc(var(--mi) * 0.6s);
+  user-select: none;
+}
+
+.ti-mantra:nth-child(1) { top: 18%; left: 8%; }
+.ti-mantra:nth-child(2) { top: 30%; right: 9%; }
+.ti-mantra:nth-child(3) { top: 55%; left: 5%; font-size: clamp(0.55rem, 1vw, 0.85rem); }
+.ti-mantra:nth-child(4) { top: 22%; right: 5%; }
+.ti-mantra:nth-child(5) { top: 65%; right: 8%; font-size: clamp(0.55rem, 1vw, 0.85rem); }
+
+@keyframes tiMantraFloat {
+  from { transform: translateY(0px);   opacity: 0.12; }
+  to   { transform: translateY(-14px); opacity: 0.45; }
+}
+
+/* ── Logo ── */
+.ti-logo {
+  position: relative;
+  z-index: 10;
+  margin-bottom: 14px;
+  opacity: 0;
+  filter: drop-shadow(0 0 32px rgba(212,175,55,0.55));
+}
+
+.ti-logo img {
+  height: clamp(64px, 11vh, 96px);
+  width: auto;
+}
+
+/* ── Divider ── */
+.ti-divider {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  opacity: 0;
+}
+
+.ti-divider-line {
+  display: block;
+  width: 70px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212,175,55,0.8), transparent);
+}
+
+.ti-divider-diamond {
+  display: block;
+  width: 6px;
+  height: 6px;
+  background: #d4af37;
+  transform: rotate(45deg);
+  box-shadow: 0 0 10px rgba(212,175,55,1), 0 0 20px rgba(212,175,55,0.5);
+}
+
+/* ── Tagline ── */
+.ti-tagline {
+  position: relative;
+  z-index: 10;
+  opacity: 0;
+  margin-bottom: 0;
+}
+
+.ti-tagline p {
+  font-family: var(--rt-font-brand, 'Cinzel', serif);
+  font-size: clamp(0.55rem, 1.1vw, 0.72rem);
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(212,175,55,0.9);
+  white-space: nowrap;
+  text-shadow: 0 0 24px rgba(212,175,55,0.5);
+}
+
+/* ── Shubh Labh ── */
+.ti-shubh-labh {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(280px, 34vw, 460px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 4%;
+  z-index: 12;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.ti-shubh,
+.ti-labh {
+  font-family: var(--rt-font-display, 'Cormorant Garamond', Georgia, serif);
+  font-size: clamp(1.4rem, 3.5vw, 2.4rem);
+  font-weight: 700;
+  color: #f0d060;
+  text-shadow:
+    0 0 16px rgba(212,175,55,1),
+    0 0 40px rgba(212,175,55,0.6),
+    0 0 80px rgba(212,175,55,0.3);
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+/* ── Arch + Doors ── */
+.ti-arch-wrap {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(280px, 34vw, 460px);
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Pointed temple arch (shikhara style) */
+.ti-arch-border {
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgba(212,175,55,0.55);
+  border-bottom: none;
+  clip-path: polygon(50% 0%, 100% 12%, 100% 100%, 0% 100%, 0% 12%);
+  box-shadow:
+    0 0 40px rgba(212,175,55,0.2),
+    inset 0 0 40px rgba(212,175,55,0.08);
+}
+
+.ti-arch-inner-border {
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(212,175,55,0.2);
+  border-bottom: none;
+  clip-path: polygon(50% 0%, 100% 12%, 100% 100%, 0% 100%, 0% 12%);
+}
+
+/* Gem at arch top */
+.ti-arch-top-gem {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  background: radial-gradient(circle at 35% 35%, #fff8c0, #d4af37 50%, #8b6914);
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  box-shadow: 0 0 18px 6px rgba(212,175,55,0.8);
+  z-index: 5;
+}
+
+/* Doors */
+.ti-doors {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 86%;
+  height: 74%;
+  display: flex;
+  perspective: 1100px;
+  perspective-origin: 50% 38%;
+}
+
+.ti-door {
+  flex: 1;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.ti-door-l { transform-origin: left center; }
+.ti-door-r { transform-origin: right center; }
+
+.ti-door-panel {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(170deg, #1a1400 0%, #2a1e04 25%, #1a1400 60%, #0e0c00 100%);
+  border: 1px solid rgba(212,175,55,0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.ti-door-l .ti-door-panel {
+  box-shadow: inset -4px 0 20px rgba(0,0,0,0.7), 3px 0 12px rgba(0,0,0,0.5);
+}
+
+.ti-door-r .ti-door-panel {
+  box-shadow: inset 4px 0 20px rgba(0,0,0,0.7), -3px 0 12px rgba(0,0,0,0.5);
+}
+
+/* Inner frame */
+.ti-door-frame {
+  position: absolute;
+  inset: 6% 8%;
+  border: 1.5px solid rgba(212,175,55,0.25);
+  pointer-events: none;
+}
+
+.ti-door-frame::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(212,175,55,0.12);
+}
+
+/* Door strip — center seam */
+.ti-door-strip {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: linear-gradient(180deg, #f0d060, #d4af37 40%, #8b6914 80%, #4a3800);
+  box-shadow: 0 0 12px rgba(212,175,55,0.6);
+}
+
+.ti-door-l .ti-door-strip { right: 0; }
+.ti-door-r .ti-door-strip { left: 0; }
+
+/* Door carvings */
+.ti-door-carving {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 1px solid rgba(212,175,55,0.22);
+  border-radius: 2px;
+}
+
+.ti-carving-om {
+  width: 50%;
+  height: 28%;
+  top: 10%;
+  background: linear-gradient(135deg, rgba(212,175,55,0.08), transparent 70%);
+}
+
+.ti-carving-lotus {
+  width: 40%;
+  height: 20%;
+  top: 44%;
+  border-color: rgba(212,175,55,0.15);
+}
+
+.ti-carving-bottom {
+  width: 30%;
+  height: 14%;
+  top: 70%;
+  border-color: rgba(212,175,55,0.1);
+}
+
+/* Door knob */
+.ti-door-knob {
+  position: absolute;
+  top: 50%;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff8c0, #d4af37 60%, #8b6914);
+  box-shadow: 0 0 10px rgba(212,175,55,0.7), inset 0 1px 2px rgba(255,255,255,0.3);
+  transform: translateY(-50%);
+}
+
+.ti-door-l .ti-door-knob { right: 12%; }
+.ti-door-r .ti-door-knob { left: 12%; }
+
+/* Floor */
+.ti-floor {
+  position: absolute;
+  bottom: 0;
+  left: -35%;
+  right: -35%;
+  height: 9vh;
+  background: linear-gradient(180deg, #1a1400, #0e0c00);
+  border-top: 1px solid rgba(212,175,55,0.25);
+  overflow: hidden;
+}
+
+.ti-floor-grid {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(90deg, transparent, transparent 47px, rgba(212,175,55,0.06) 47px, rgba(212,175,55,0.06) 48px),
+    repeating-linear-gradient(0deg,  transparent, transparent 47px, rgba(212,175,55,0.04) 47px, rgba(212,175,55,0.04) 48px);
+}
+
+.ti-floor-reflection {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(212,175,55,0.14), transparent 80%);
+  filter: blur(8px);
+}
+
+/* ── Pillars — hidden ── */
+.ti-pillar { display: none; }
+
+/* ── Progress bar ── */
+.ti-progress-track {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: rgba(212,175,55,0.08);
+  z-index: 20;
+}
+
+.ti-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, rgba(212,175,55,0.3), #d4af37, rgba(212,175,55,0.3));
+  box-shadow: 0 0 10px rgba(212,175,55,0.8);
+  transform-origin: left center;
+}
+
+/* Shown only if browser blocks autoplay; any tap also unlocks. */
+.ti-enter {
+  position: absolute;
+  left: 50%;
+  bottom: 16%;
+  transform: translateX(-50%);
+  z-index: 30;
+  opacity: 0;
+  padding: 14px 36px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  background: rgba(10, 8, 0, 0.62);
+  color: #f0d78c;
+  font-family: var(--rt-font-brand, 'Cinzel', serif);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.3);
+  animation: tiEnterPulse 1.8s ease-in-out infinite;
+}
+
+.ti-enter:hover {
+  background: rgba(212, 175, 55, 0.16);
+  color: #ffe9a8;
+}
+
+.ti-enter.is-on {
+  animation: none;
+  border-color: rgba(212, 175, 55, 0.35);
+  color: rgba(240, 215, 140, 0.75);
+  letter-spacing: 0.2em;
+}
+
+@keyframes tiEnterPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.28); }
+  50% { box-shadow: 0 0 0 12px rgba(212, 175, 55, 0); }
+}
+
+/* ── Tap for sound ── */
+.ti-tap-sound {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 22;
+  background: rgba(212, 175, 55, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  color: #f0d78c;
+  font-family: var(--rt-font-brand, 'Cinzel', serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 12px 28px;
+  border-radius: 999px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  animation: tiTapPulse 2.2s ease-in-out infinite;
+}
+
+.ti-tap-sound:hover {
+  background: rgba(212, 175, 55, 0.28);
+  color: #fff4cc;
+  border-color: rgba(240, 215, 140, 0.8);
+}
+
+@keyframes tiTapPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.35); }
+  50% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+}
+
+/* ── Skip button ── */
+.ti-skip {
+  position: absolute;
+  bottom: 28px;
+  right: 28px;
+  z-index: 20;
+  background: rgba(212,175,55,0.06);
+  border: 1px solid rgba(212,175,55,0.25);
+  color: rgba(212,175,55,0.7);
+  font-family: var(--rt-font-brand, 'Cinzel', serif);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 8px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  opacity: 0;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  backdrop-filter: blur(10px);
+}
+
+.ti-skip:hover {
+  background: rgba(212,175,55,0.15);
+  color: #d4af37;
+  border-color: rgba(212,175,55,0.5);
+}
+
+.ti-skip span {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.ti-skip:hover span { transform: translateX(3px); }
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .ti-arch-wrap { width: 82vw; }
+  .ti-skip      { bottom: 18px; right: 14px; }
+  .ti-tap-sound { bottom: 70px; font-size: 0.68rem; padding: 11px 22px; }
+  .ti-enter     { bottom: 18%; font-size: 0.72rem; letter-spacing: 0.18em; padding: 12px 28px; }
+  .ti-mantra    { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ti-ray, .ti-particle, .ti-mantra { animation: none !important; }
+}

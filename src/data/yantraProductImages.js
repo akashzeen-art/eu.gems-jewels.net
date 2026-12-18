@@ -1,0 +1,58 @@
+/** Auto-pruned to live catalogue products only. */
+const SHEETS = 'https://gems.b-cdn.net/yantrasheets/'
+
+export const YANTRA_PRODUCT_IMAGES = {
+  "buy/annapurna-yantra": `${SHEETS}Annapurna%20Yantra.png`,
+  "buy/budha-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/01_Budha_Yantra_in_Pure_Silver.jpg",
+  "buy/chandra-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/08_Chandra_Yantra_in_Pure_Silver.jpg",
+  "buy/dattatreya-yantra": `${SHEETS}Dattatreya%20Yantra.png`,
+  "buy/dhan-akarshan-yantra": `${SHEETS}Dhan%20Akarshan%20Yantra.png`,
+  "buy/dhanvantri-yantra": `${SHEETS}Dhanvantri%20Yantra.png`,
+  "buy/durga-yantra": `${SHEETS}Durga%20Yantra.png`,
+  "buy/ganesh-yantra": `${SHEETS}Ganesh%20Yantra.png`,
+  "buy/gayatri-yantra": `${SHEETS}Gayatri%20Yantra.png`,
+  "buy/hanuman-yantra": `${SHEETS}Hanuman%20Yantra.png`,
+  "buy/indrakshi-yantra": `${SHEETS}Indrakshi%20Yantra.png`,
+  "buy/kailash-dhanraksha-yantra": `${SHEETS}Kaiash%20Dhanraksha%20Yantra.png`,
+  "buy/kanak-dhara-laxmi-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/12_Kanak_Dhara_Laxmi_Yantra_in_Pure_Silver.jpg",
+  "buy/kanakdhara-yantra": `${SHEETS}Kanakdhara%20Yantra.png`,
+  "buy/katyayani-yantra": `${SHEETS}Katyayani%20Yantra.png`,
+  "buy/ketu-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/04_Ketu_Yantra_in_Pure_Silver.jpg",
+  "buy/krishna-yantra": `${SHEETS}Krishna%20Yantra.png`,
+  "buy/kuber-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/07_Kuber_Yantra_in_Pure_Silver.jpg",
+  "buy/lagna-yog-yantra": `${SHEETS}Lagna%20Yog%20Yantra.png`,
+  "buy/maha-siddh-baglamukhi-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Maha%20Siddh%20Baglamukhi%20Yantra%20on%20Lotus.png",
+  "buy/maha-siddh-mahamrityunjaya-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Maha%20Siddh%20Mahamrityunjaya%20Yantra%20on%20Lotus.png",
+  "buy/maha-siddh-sudarshan-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Maha%20Siddh%20Sudarshan%20Yantra%20on%20Lotus.png",
+  "buy/mahakali-yantra": `${SHEETS}Mahakali%20Yantra.png`,
+  "buy/mahalaxmi-yantra": `${SHEETS}Mahalakhmi%20Yantra.png`,
+  "buy/mahamrityunjaya-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/02_Mahamrityunjaya_Yantra_in_Pure_Silver.png",
+  "buy/mangal-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/03_Mangal_Yantra_in_Pure_Silver.jpg",
+  "buy/mangal-yantra-in-pure-silver-999": "https://gems.b-cdn.net/silver%20yantras/03_Mangal_Yantra_in_Pure_Silver_999.png",
+  "buy/rahu-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/09_Rahu_Yantra_in_Pure_Silver.jpg",
+  "buy/shani-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/05_Shani_Yantra_in_Pure_Silver.jpg",
+  "buy/shri-navgraha-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/01_Shri_Navgraha_Yantra_in_Pure_Silver.png",
+  "buy/shukra-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/06_Shukra_Yantra_in_Pure_Silver.jpg",
+  "buy/siddh-buddh-yantra-in-pure-silver-999": "https://gems.b-cdn.net/silver%20yantras/04_Siddh_Buddh_Yantra_in_Pure_Silver_999.png",
+  "buy/siddh-meru-dhan-akarshan-yantra-on-lotus": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Dhan%20Akarshan%20Yantra%20on%20Lotus.png",
+  "buy/siddh-meru-ganesh-yantra-on-lotus": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Ganesh%20Yantra%20on%20Lotus.png",
+  "buy/siddh-meru-gayatri-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Gayatri%20Yantra.png",
+  "buy/siddh-meru-gayatri-yantra-on-lotus": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Gayatri%20Yantra%20on%20Lotus.png",
+  "buy/siddh-meru-kamdev-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Kamdev%20Yantra.png",
+  "buy/siddh-meru-kamdev-yantra-on-lotus": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Kamdev%20Yantra%20on%20Lotus.png",
+  "buy/siddh-meru-katyayani-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Katyayani%20Yantra.png",
+  "buy/siddh-meru-krishna-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Krishna%20Yantra.png",
+  "buy/siddh-meru-mahamrityunjaya-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Mahamrityunjaya%20Yantra.png",
+  "buy/siddh-meru-santan-gopal-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Santan%20Gopal%20Yantra.png",
+  "buy/siddh-meru-saraswati-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Saraswati%20Yantra.png",
+  "buy/siddh-meru-shiva-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Shiva%20Yantra.png",
+  "buy/siddh-meru-vishnu-yantra": "https://gems.b-cdn.net/siddh%20meru%20yantras/Siddh%20Meru%20Vishnu%20Yantra.png",
+  "buy/siddh-shani-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/10_Siddh_Shani_Yantra_in_Pure_Silver.jpg",
+  "buy/surya-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/02_Surya_Yantra_in_Pure_Silver.jpg",
+  "buy/vastu-devata-yantra-in-pure-silver": "https://gems.b-cdn.net/silver%20yantras/11_Vastu_Devata_Yantra_in_Pure_Silver.jpg",
+}
+
+export function getYantraProductImage(slug = '') {
+  const key = String(slug || '')
+  return YANTRA_PRODUCT_IMAGES[key.startsWith('/') ? key.slice(1) : key] || ''
+}

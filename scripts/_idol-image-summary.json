@@ -1,0 +1,47 @@
+{
+  "brass": {
+    "slug": "p/god-statues-and-idols",
+    "total": 356,
+    "local": 1,
+    "missing": 355
+  },
+  "bronze": {
+    "slug": "p/bronze-idols-of-gods-and-goddesses",
+    "total": 78,
+    "local": 71,
+    "missing": 7
+  },
+  "silver": {
+    "slug": "p/silver-idols-gods-goddesses",
+    "total": 101,
+    "local": 101,
+    "missing": 0
+  },
+  "categoriesBannered": [
+    {
+      "slug": "c/god-and-goddess-idols",
+      "banner": "/image/idol/01-brass-idols.jpg"
+    },
+    {
+      "slug": "p/god-statues-and-idols",
+      "banner": "/image/idol/01-brass-idols.jpg"
+    },
+    {
+      "slug": "p/bronze-idols-of-gods-and-goddesses",
+      "banner": "/image/idol/02-bronze-idols.jpg"
+    },
+    {
+      "slug": "p/silver-idols-gods-goddesses",
+      "banner": "/image/idol/03-silver-idols.jpg"
+    }
+  ],
+  "bronzeMissing": [
+    "buy/dhanavantri-idol-in-bronze — Dhanvantri Bronze Panchaloha Idol (God of Ayurveda)",
+    "buy/goddess-varahi-idol-in-bronze — Goddess Varahi Bronze Panchaloha Idol",
+    "buy/goddess-matangi-idol-in-bronze — Goddess Matangi Mahavidya Bronze Panchaloha Idol",
+    "buy/gayatri-devi-in-bronze — Gayatri Devi Bronze Panchaloha Idol",
+    "buy/goddess-shivagami-in-bronze — Goddess Shivagami in Bronze",
+    "buy/nandi-the-bull-in-bronze — Nandi Shivahan Bronze Panchaloha Idol",
+    "buy/natraja-and-shivagami-idols-in-bronze — Natraja and Shivagami Idols in Bronze"
+  ]
+}
