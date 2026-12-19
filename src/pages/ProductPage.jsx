@@ -14,7 +14,7 @@ import { getYantraFixedPrice } from '../data/yantraFixedPrices'
 import { getGemstoneFixedPrice } from '../data/gemstoneFixedPrices'
 import { OPEN_BOX_DELIVERY_TEXT, showsOpenBoxDelivery } from '../data/openBoxDelivery'
 import { isProductOnDemand } from '../data/onDemand'
-import { formatEur, inrToEurUp } from '../data/usdPricing'
+import { formatEur, hasExcelFinalEur, inrToEurUp, listedEurPrice } from '../data/usdPricing'
 
 function isBlessedOption(opt) {
   return /blessed|abhimantrit/i.test(String(opt?.name || ''))
@@ -152,15 +152,15 @@ export default function ProductPage() {
 
   const displayPrice = isPujaProduct ? pujaFixedPrice : productBasePrice
 
-  /** Live EUR price point: base EUR UP + Blessed (€10/€50) + extras. */
+  /** Product EUR = Excel final − €22 when available; otherwise INR → EUR UP. Plus Blessed / extras. */
   const displayEur = useMemo(() => {
     const baseInr = isPujaProduct ? pujaFixedPrice : productBasePrice
-    if (!(baseInr > 0)) return 0
+    if (!(baseInr > 0) && !hasExcelFinalEur(slugValue)) return 0
     const blessed = isBlessedOption(energy)
-    return inrToEurUp(baseInr)
+    return listedEurPrice(slugValue, baseInr)
       + (blessed ? blessedAddOnEur(baseInr) : 0)
       + inrToEurUp(extrasInr)
-  }, [isPujaProduct, pujaFixedPrice, productBasePrice, energy, extrasInr])
+  }, [isPujaProduct, pujaFixedPrice, productBasePrice, energy, extrasInr, slugValue])
 
   const isOnDemand = Boolean(
     product?.onDemand

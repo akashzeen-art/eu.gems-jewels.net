@@ -21,6 +21,7 @@ import {
   finalEurPrice,
   formatEur,
   inrToEurUp,
+  listedEurPrice,
   requiresTransferOrCrypto,
 } from '../data/usdPricing'
 
@@ -36,7 +37,7 @@ function lineEur(item) {
   const blessedInr = item.energyChoice === 'blessed' ? blessedAddOnPrice(base) : 0
   const blessedEur = item.energyChoice === 'blessed' ? blessedAddOnEur(base) : 0
   const extrasInr = Math.max(0, Number(item.unitPrice) - Number(base) - blessedInr)
-  return (inrToEurUp(base) + blessedEur + inrToEurUp(extrasInr)) * qty
+  return (listedEurPrice(item.slug, base) + blessedEur + inrToEurUp(extrasInr)) * qty
 }
 
 function canOfferEnergization(item) {

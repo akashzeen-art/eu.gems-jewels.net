@@ -6,7 +6,7 @@ import {
   NEPAL_RUDRAKSHA_FIXED_PRICES,
   getRudrakshaFixedPrice,
 } from './rudrakshaRegular'
-import { inrToEurUp } from './usdPricing'
+import { listedEurPrice } from './usdPricing'
 
 /** Catalogue EUR UP above this → On Demand (no online payment). */
 export const ON_DEMAND_EUR_MIN = 500
@@ -49,8 +49,8 @@ export function isRudrakshaOnDemand(slug = '') {
   return false
 }
 
-export function isHighPriceOnDemand(priceInr = 0) {
-  return inrToEurUp(priceInr) > ON_DEMAND_EUR_MIN
+export function isHighPriceOnDemand(priceInr = 0, slug = '') {
+  return listedEurPrice(slug, priceInr) > ON_DEMAND_EUR_MIN
 }
 
 /** True for curated gemstone / highest Rudraksha / high catalogue price. */
@@ -59,7 +59,7 @@ export function isProductOnDemand(slug = '', priceInr = 0) {
   if (isRudrakshaOnDemand(slug)) return true
   // Rudraksha Regular: only the highest-priced item per line (Nepal / Java / Bracelet / Mala)
   if (getRudrakshaFixedPrice(slug) != null) return false
-  return isHighPriceOnDemand(priceInr)
+  return isHighPriceOnDemand(priceInr, slug)
 }
 
 /**

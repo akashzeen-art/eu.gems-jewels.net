@@ -1,4 +1,5 @@
-/** Live EUR pricing from INR catalogue amounts (matches pricing Excel UP formula). */
+/** Live EUR pricing. Catalogue products use Excel `final price (EUR)` when present. */
+import { getExcelFinalEur } from './excelEurPrices'
 
 export const EUR_COURIER = 22
 export const EUR_FX = 93
@@ -36,7 +37,21 @@ export function inrToEurUp(priceInr) {
 /** @deprecated Use inrToEurUp */
 export const inrToUsdUp = inrToEurUp
 
-/** Order total charged to the customer: product EUR UP (+ qty) + flat courier. */
+/**
+ * Website EUR price shown on product / cart lines.
+ * Excel `final price (EUR)` already includes courier, so display that minus €22.
+ */
+export function listedEurPrice(slug, priceInr) {
+  const excel = getExcelFinalEur(slug)
+  if (excel != null) return Math.max(0, excel - EUR_COURIER)
+  return inrToEurUp(priceInr)
+}
+
+export function hasExcelFinalEur(slug) {
+  return getExcelFinalEur(slug) != null
+}
+
+/** Order total charged to the customer: product EUR (+ qty) + flat courier €22. */
 export function finalEurPrice(productEurUp) {
   const n = Number(productEurUp)
   const products = Number.isFinite(n) && n > 0 ? Math.round(n) : 0
